@@ -162,20 +162,21 @@
 ═══════════════════════════════════════════════════════════════════════════ -->
 <div class="content" id="content-en">
 
-  <p class="updated">Last updated: June 26, 2026</p>
+  <p class="updated">Last updated: August 5, 2026</p>
 
   <!-- Intro -->
   <div class="section" style="margin-top:24px">
     <span class="section-icon">📋</span>
     <h2>Introduction</h2>
     <p>
-      Qatra ("the app") is a personal water balance tracker developed for Android.
+      Qatra ("the app") is a personal water balance tracker for Android and iOS.
       This Privacy Policy explains what data the app accesses, how it is handled,
       and what rights you have as a user.
     </p>
     <div class="highlight">
-      Qatra does not collect, transmit, or share any personal data with third parties.
-      All data stays on your device.
+      Your profile and drinking history stay on your device. What leaves it is
+      anonymous usage statistics — and, only if you turn weather adjustment on,
+      approximate coordinates used to look up the temperature.
     </div>
   </div>
 
@@ -198,9 +199,24 @@
       <li>Selected interface language and display units</li>
     </ul>
     <p>
-      <strong>None of this information is sent to any server.</strong>
-      It is processed locally on your device solely to calculate your goal and
-      display statistics.
+      <strong>Your profile and your drinking history stay on your device.</strong>
+      Your exact weight, age, water entries and reminder settings are never
+      uploaded. They are processed locally to calculate your goal and draw your
+      statistics.
+    </p>
+    <p>
+      <strong>Approximate location (optional).</strong> If you switch on weather
+      adjustment, the app asks for location permission and sends your coordinates
+      to a weather service to look up the current temperature, so it can raise
+      your goal on hot days. Coordinates are used for that single request and are
+      not stored by us. If you leave the feature off, no location is requested.
+    </p>
+    <p>
+      <strong>Usage analytics.</strong> The app reports anonymous usage events —
+      which screens you open, that water was logged, that a streak was reached,
+      that an error occurred. Where a profile figure is relevant it is sent only
+      as a <em>range</em> (for example age “25–34”, weight “80–90 kg”), never as
+      your actual number. Analytics carries no name, email or phone number.
     </p>
   </div>
 
@@ -209,9 +225,10 @@
     <span class="section-icon">💾</span>
     <h2>2. Data Storage</h2>
     <p>
-      All data is stored exclusively on your device using the operating system's
-      local storage (AsyncStorage / SQLite). The app does not use any cloud
-      database, remote API, or analytics service.
+      Your hydration data is stored exclusively on your device using the
+      operating system's local storage. The app has no user account, no cloud
+      database and no server of ours: we cannot read your history, and there is
+      nothing on our side to hand over or lose.
     </p>
     <p>
       <strong>Backup &amp; Restore.</strong> The app provides an optional export
@@ -229,18 +246,31 @@
   <div class="section">
     <span class="section-icon">🔒</span>
     <h2>3. Third-Party Services</h2>
+    <p>Qatra uses exactly two external services, and nothing else:</p>
+    <ul>
+      <li>
+        <strong>Google Firebase Analytics</strong> — anonymous usage statistics,
+        as described in section 1. Google processes this data as our provider;
+        see the
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy documentation</a>.
+      </li>
+      <li>
+        <strong>Open-Meteo</strong> — a free weather service. It receives your
+        approximate coordinates only when weather adjustment is enabled, and
+        only to return the current temperature. No account or identifier is
+        attached to the request.
+      </li>
+    </ul>
     <p>Qatra does <strong>not</strong> integrate any of the following:</p>
     <ul>
       <li>Advertising networks (no ads of any kind)</li>
-      <li>Analytics SDKs (Firebase Analytics, Amplitude, Mixpanel, etc.)</li>
       <li>Crash-reporting services (Sentry, Crashlytics, etc.)</li>
       <li>Social login or social SDKs</li>
       <li>Payment processors</li>
     </ul>
     <p>
-      The app uses the <strong>open-source React Native framework</strong> and the
-      <strong>Expo SDK</strong> for its runtime. These do not collect user data
-      in production builds.
+      The app is built on the <strong>open-source React Native framework</strong>
+      and the <strong>Expo SDK</strong>.
     </p>
   </div>
 
@@ -263,14 +293,24 @@
   <!-- 5. Permissions -->
   <div class="section">
     <span class="section-icon">⚙️</span>
-    <h2>5. Android Permissions</h2>
-    <p>The app requests the following Android permissions:</p>
+    <h2>5. Permissions</h2>
+    <p><strong>Android</strong></p>
     <ul>
       <li><strong>POST_NOTIFICATIONS</strong> — to display water reminder notifications.</li>
       <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — to deliver reminders at precise times.</li>
+      <li><strong>ACCESS_COARSE / FINE_LOCATION</strong> — only if you enable weather adjustment.</li>
       <li><strong>READ / WRITE_EXTERNAL_STORAGE</strong> (Android ≤ 12) — only used if you manually trigger a data export.</li>
     </ul>
-    <p>No permission is used to collect or transmit personal data.</p>
+    <p><strong>iOS</strong></p>
+    <ul>
+      <li><strong>Notifications</strong> — to display water reminders.</li>
+      <li><strong>Location, while using the app</strong> — only if you enable weather adjustment. Qatra never requests background or “always” location.</li>
+      <li><strong>Motion</strong> — declared because the location component of the system references it; Qatra itself does not read step or motion data.</li>
+    </ul>
+    <p>
+      Every permission is optional. Declining any of them leaves the rest of the
+      app fully usable — you simply lose that one feature.
+    </p>
   </div>
 
   <!-- 6. Children's Privacy -->
@@ -280,8 +320,9 @@
     <p>
       Qatra does not knowingly collect any personal information from children
       under the age of 13 (or the applicable age of digital consent in your
-      jurisdiction). Since the app does not transmit any data at all, there is
-      no risk of inadvertent data collection from any age group.
+      jurisdiction). The app has no registration, no messaging and no user
+      profile that could identify a child, and the usage statistics it sends are
+      anonymous.
     </p>
     <p>
       If you believe a child has provided personal information through the app,
@@ -326,20 +367,21 @@
 ═══════════════════════════════════════════════════════════════════════════ -->
 <div class="content" id="content-ru" data-lang="ru">
 
-  <p class="updated">Последнее обновление: 26 июня 2026 г.</p>
+  <p class="updated">Последнее обновление: 5 августа 2026 г.</p>
 
   <!-- Intro -->
   <div class="section" style="margin-top:24px">
     <span class="section-icon">📋</span>
     <h2>Введение</h2>
     <p>
-      Qatra — персональный трекер водного баланса для Android.
+      Qatra — персональный трекер водного баланса для Android и iOS.
       Настоящая Политика конфиденциальности описывает, к каким данным приложение
       имеет доступ, как они обрабатываются и какими правами вы обладаете как пользователь.
     </p>
     <div class="highlight">
-      Qatra не собирает, не передаёт и не передаёт персональные данные третьим лицам.
-      Все данные остаются на вашем устройстве.
+      Ваш профиль и история питья остаются на устройстве. Наружу уходит только
+      анонимная статистика использования, а при включённом учёте погоды —
+      приблизительные координаты для запроса температуры.
     </div>
   </div>
 
@@ -362,9 +404,25 @@
       <li>Выбранный язык интерфейса и единицы измерения</li>
     </ul>
     <p>
-      <strong>Ни одна из этих данных не отправляется на серверы.</strong>
-      Вся обработка происходит локально на вашем устройстве исключительно для
-      расчёта нормы и отображения статистики.
+      <strong>Профиль и история питья остаются на устройстве.</strong>
+      Ваш точный вес, возраст, записи о воде и настройки напоминаний никуда не
+      выгружаются — они обрабатываются локально, чтобы рассчитать норму и
+      построить статистику.
+    </p>
+    <p>
+      <strong>Приблизительное местоположение (по желанию).</strong> Если вы
+      включите учёт погоды, приложение запросит доступ к геолокации и отправит
+      координаты погодному сервису, чтобы узнать текущую температуру и повысить
+      норму в жару. Координаты используются только для этого запроса и нами не
+      сохраняются. Если функция выключена, доступ не запрашивается.
+    </p>
+    <p>
+      <strong>Аналитика использования.</strong> Приложение отправляет анонимные
+      события: какие экраны открыты, что вода добавлена, что достигнута серия,
+      что произошла ошибка. Данные профиля, если они нужны для статистики,
+      уходят только <em>диапазоном</em> — например, возраст «25–34», вес
+      «80–90 кг», — а не вашим настоящим числом. Ни имени, ни почты, ни телефона
+      в аналитике нет.
     </p>
   </div>
 
@@ -373,9 +431,10 @@
     <span class="section-icon">💾</span>
     <h2>2. Хранение данных</h2>
     <p>
-      Все данные хранятся исключительно на вашем устройстве в локальном хранилище
-      операционной системы (AsyncStorage / SQLite). Приложение не использует
-      облачные базы данных, удалённые API или аналитические сервисы.
+      Данные о вашем потреблении воды хранятся исключительно на устройстве, в
+      локальном хранилище операционной системы. У приложения нет учётной записи,
+      облачной базы и нашего сервера: мы не можем прочитать вашу историю, и на
+      нашей стороне нечего выдать или потерять.
     </p>
     <p>
       <strong>Резервное копирование.</strong> Приложение предоставляет опциональную
@@ -393,10 +452,24 @@
   <div class="section">
     <span class="section-icon">🔒</span>
     <h2>3. Сторонние сервисы</h2>
+    <p>Qatra использует ровно два внешних сервиса и ничего больше:</p>
+    <ul>
+      <li>
+        <strong>Google Firebase Analytics</strong> — анонимная статистика
+        использования, описанная в разделе 1. Google обрабатывает эти данные как
+        наш поставщик услуг, подробности — в
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">документации Firebase о конфиденциальности</a>.
+      </li>
+      <li>
+        <strong>Open-Meteo</strong> — бесплатный погодный сервис. Получает ваши
+        приблизительные координаты только при включённом учёте погоды и только
+        чтобы вернуть текущую температуру. К запросу не привязаны ни аккаунт, ни
+        идентификатор.
+      </li>
+    </ul>
     <p>Qatra <strong>не</strong> включает никаких:</p>
     <ul>
       <li>Рекламных сетей (реклама отсутствует полностью)</li>
-      <li>Аналитических SDK (Firebase Analytics, Amplitude, Mixpanel и т.п.)</li>
       <li>Сервисов отчётов о сбоях (Sentry, Crashlytics и т.п.)</li>
       <li>SDK социальных сетей или систем входа через соцсети</li>
       <li>Платёжных систем</li>
@@ -426,14 +499,24 @@
   <!-- 5 -->
   <div class="section">
     <span class="section-icon">⚙️</span>
-    <h2>5. Разрешения Android</h2>
-    <p>Приложение запрашивает следующие разрешения Android:</p>
+    <h2>5. Разрешения</h2>
+    <p><strong>Android</strong></p>
     <ul>
       <li><strong>POST_NOTIFICATIONS</strong> — для отображения напоминаний о воде.</li>
       <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — для доставки напоминаний в точное время.</li>
+      <li><strong>ACCESS_COARSE / FINE_LOCATION</strong> — только при включённом учёте погоды.</li>
       <li><strong>READ / WRITE_EXTERNAL_STORAGE</strong> (Android ≤ 12) — только при ручном экспорте данных.</li>
     </ul>
-    <p>Ни одно разрешение не используется для сбора или передачи персональных данных.</p>
+    <p><strong>iOS</strong></p>
+    <ul>
+      <li><strong>Уведомления</strong> — для напоминаний о воде.</li>
+      <li><strong>Геолокация при использовании приложения</strong> — только при включённом учёте погоды. Доступ «всегда» и фоновая геолокация не запрашиваются никогда.</li>
+      <li><strong>Движение</strong> — объявлено, потому что на него ссылается системный компонент геолокации; сама Qatra данные шагомера не читает.</li>
+    </ul>
+    <p>
+      Любое разрешение необязательно. Отказ не ломает приложение — вы просто
+      теряете соответствующую функцию.
+    </p>
   </div>
 
   <!-- 6 -->
@@ -443,8 +526,8 @@
     <p>
       Qatra не собирает намеренно никакой персональной информации от детей
       до 13 лет (или иного применимого возраста согласия в вашей юрисдикции).
-      Поскольку приложение вообще не передаёт никакие данные, риска случайного
-      сбора данных любой возрастной группы нет.
+      В приложении нет регистрации, переписки и профиля, по которому можно
+      опознать ребёнка, а отправляемая статистика использования анонимна.
     </p>
     <p>
       Если вы считаете, что ребёнок предоставил персональные данные через
