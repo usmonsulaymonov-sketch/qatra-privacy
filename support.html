@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Qatra</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue:    #0079F3;
+      --blue-bg: #EBF4FF;
+      --text:    #1A1A2E;
+      --muted:   #6B7280;
+      --border:  #E5E7EB;
+      --bg:      #FFFFFF;
+      --section: #F9FAFB;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--blue);
+      padding: 48px 24px 40px;
+      text-align: center;
+      color: #fff;
+    }
+    .logo {
+      width: 72px; height: 72px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+    header h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { font-size: 15px; opacity: 0.85; margin-top: 6px; }
+
+    /* ── Language tabs ── */
+    .lang-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 24px 24px 0;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .lang-tab {
+      padding: 8px 24px;
+      border-radius: 99px;
+      border: 2px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .lang-tab.active {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #fff;
+    }
+
+    /* ── Content ── */
+    .content {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+
+    .section {
+      background: var(--section);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    .section-icon {
+      font-size: 22px;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+    .section p  { color: #374151; margin-bottom: 10px; }
+    .section p:last-child { margin-bottom: 0; }
+    .section ul {
+      padding-left: 20px;
+      color: #374151;
+    }
+    .section ul li { margin-bottom: 6px; }
+
+    /* highlight box */
+    .highlight {
+      background: var(--blue-bg);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 18px;
+      margin: 12px 0;
+      color: #1e3a5f;
+      font-weight: 500;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      background: var(--blue);
+      color: #fff !important;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 99px;
+      margin-top: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer a { color: var(--blue); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* lang switching */
+    [data-lang="ru"] { display: none; }
+
+    @media (max-width: 600px) {
+      header { padding: 36px 16px 32px; }
+      header h1 { font-size: 22px; }
+      .section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ Header ══════════════════════════════════════════════════════════════ -->
+<header>
+  <div class="logo">💧</div>
+  <h1>Qatra</h1>
+  <p>Water Balance Tracker · Support</p>
+</header>
+
+<!-- ══ Language tabs ═══════════════════════════════════════════════════════ -->
+<div class="lang-tabs">
+  <button class="lang-tab active" onclick="setLang('en')">English</button>
+  <button class="lang-tab"        onclick="setLang('ru')">Русский</button>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     ENGLISH
+═══════════════════════════════════════════════════════════════════════════ -->
+<div class="content" id="content-en">
+
+  <!-- Contact -->
+  <div class="section" style="margin-top:24px; text-align:center;">
+    <span class="section-icon">✉️</span>
+    <h2>Contact us</h2>
+    <p>Have a question, found a bug, or want to suggest something? Write to us — we read every message.</p>
+    <a class="contact-btn" href="mailto:usmon.sulaymonov@gmail.com">usmon.sulaymonov@gmail.com</a>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <span class="section-icon">💧</span>
+    <h2>How is my daily goal calculated?</h2>
+    <p>
+      Qatra calculates your goal from the weight, age, biological sex and activity
+      level you enter during onboarding. You can change these anytime in
+      Settings → Personal Data, and the goal recalculates instantly.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🌤️</span>
+    <h2>How does weather adjustment work?</h2>
+    <p>
+      When enabled, Qatra checks the temperature at your approximate location
+      and raises your goal on hot days. It only runs when you turn it on, and it
+      only uses your location for that single lookup — see our
+      <a href="https://usmonsulaymonov-sketch.github.io/qatra-privacy/">Privacy Policy</a>
+      for details.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🔔</span>
+    <h2>My reminders aren't arriving</h2>
+    <p>Check the following, in order:</p>
+    <ul>
+      <li>Settings → Reminders is turned on, with a sensible time window</li>
+      <li>Notifications for Qatra are allowed in your device's system settings</li>
+      <li>On iOS, that Focus/Do Not Disturb isn't silencing the app</li>
+      <li>On Android, that battery optimisation isn't stopping Qatra in the background</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">💾</span>
+    <h2>How do I back up or move my data?</h2>
+    <p>
+      Settings → Sync → Backup exports a file you can save anywhere — Files,
+      iCloud Drive, Google Drive, or elsewhere. Use Restore Data on the new
+      device to import it. Qatra keeps no copy of your data on a server, so this
+      file is the only way to move your history.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🗑️</span>
+    <h2>How do I delete my data?</h2>
+    <p>
+      All data lives only on your device. Uninstalling the app deletes it
+      permanently. If you just want to clear today's entries without
+      uninstalling, use Settings → Reset Today.
+    </p>
+  </div>
+
+  <p class="updated" style="margin-top: 8px;">
+    See also our <a href="https://usmonsulaymonov-sketch.github.io/qatra-privacy/" style="color: var(--blue);">Privacy Policy</a>.
+  </p>
+
+</div><!-- /content-en -->
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     РУССКИЙ
+═══════════════════════════════════════════════════════════════════════════ -->
+<div class="content" id="content-ru" data-lang="ru">
+
+  <!-- Контакт -->
+  <div class="section" style="margin-top:24px; text-align:center;">
+    <span class="section-icon">✉️</span>
+    <h2>Связаться с нами</h2>
+    <p>Есть вопрос, нашли баг или хотите что-то предложить? Напишите нам — мы читаем каждое сообщение.</p>
+    <a class="contact-btn" href="mailto:usmon.sulaymonov@gmail.com">usmon.sulaymonov@gmail.com</a>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <span class="section-icon">💧</span>
+    <h2>Как рассчитывается дневная норма?</h2>
+    <p>
+      Qatra рассчитывает норму на основе веса, возраста, пола и уровня
+      активности, которые вы указали при онбординге. Их можно изменить в любой
+      момент в Настройки → Личные данные — норма пересчитается сразу.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🌤️</span>
+    <h2>Как работает учёт погоды?</h2>
+    <p>
+      При включении Qatra узнаёт температуру по вашему приблизительному
+      местоположению и повышает норму в жаркие дни. Функция работает только при
+      включении и использует геолокацию только для этого запроса — подробности
+      в <a href="https://usmonsulaymonov-sketch.github.io/qatra-privacy/">Политике конфиденциальности</a>.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🔔</span>
+    <h2>Напоминания не приходят</h2>
+    <p>Проверьте по порядку:</p>
+    <ul>
+      <li>В Настройки → Напоминания функция включена, а временное окно задано корректно</li>
+      <li>Уведомления для Qatra разрешены в системных настройках устройства</li>
+      <li>На iOS — что режим «Фокусирование» или «Не беспокоить» не блокирует приложение</li>
+      <li>На Android — что оптимизация батареи не останавливает Qatra в фоне</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">💾</span>
+    <h2>Как сделать резервную копию или перенести данные?</h2>
+    <p>
+      Настройки → Синхронизация → Резервная копия экспортирует файл, который
+      можно сохранить куда угодно — в Файлы, iCloud Drive, Google Drive или
+      другое место. На новом устройстве используйте «Восстановить данные»,
+      чтобы импортировать его. Qatra не хранит копию ваших данных на сервере,
+      поэтому этот файл — единственный способ перенести историю.
+    </p>
+  </div>
+
+  <div class="section">
+    <span class="section-icon">🗑️</span>
+    <h2>Как удалить свои данные?</h2>
+    <p>
+      Все данные хранятся только на устройстве. Удаление приложения стирает их
+      безвозвратно. Если нужно очистить только сегодняшние записи без удаления
+      приложения — используйте Настройки → Сбросить сегодня.
+    </p>
+  </div>
+
+  <p class="updated" style="margin-top: 8px;">
+    Смотрите также нашу <a href="https://usmonsulaymonov-sketch.github.io/qatra-privacy/" style="color: var(--blue);">Политику конфиденциальности</a>.
+  </p>
+
+</div><!-- /content-ru -->
+
+<!-- ══ Footer ══════════════════════════════════════════════════════════════ -->
+<footer>
+  Qatra — Water Balance Tracker
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('content-ru').style.display = lang === 'ru' ? 'block' : 'none';
+    document.querySelectorAll('.lang-tab').forEach(function (btn, i) {
+      btn.classList.toggle('active', (lang === 'en' && i === 0) || (lang === 'ru' && i === 1));
+    });
+  }
+</script>
+
+</body>
+</html>

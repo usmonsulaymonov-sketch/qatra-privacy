@@ -578,8 +578,8 @@
 
 <script>
   function setLang(lang) {
-    document.getElementById('content-en').style.display = lang === 'en' ? '' : 'none';
-    document.getElementById('content-ru').style.display = lang === 'ru' ? '' : 'none';
+    document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('content-ru').style.display = lang === 'ru' ? 'block' : 'none';
     document.querySelectorAll('.lang-tab').forEach(function(btn, i) {
       btn.classList.toggle('active', (i === 0 && lang === 'en') || (i === 1 && lang === 'ru'));
     });
