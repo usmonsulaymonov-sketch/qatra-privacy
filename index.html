@@ -162,7 +162,7 @@
 ═══════════════════════════════════════════════════════════════════════════ -->
 <div class="content" id="content-en">
 
-  <p class="updated">Last updated: August 5, 2026</p>
+  <p class="updated">Last updated: December 24, 2026</p>
 
   <!-- Intro -->
   <div class="section" style="margin-top:24px">
@@ -177,6 +177,9 @@
       Your profile and drinking history stay on your device. What leaves it is
       anonymous usage statistics — and, only if you turn weather adjustment on,
       approximate coordinates used to look up the temperature.
+      Starting with version 1.2.1, the <strong>Android</strong> version shows
+      ads (section 3). Your health and water data are never shared with
+      advertising networks. The iOS version has no ads.
     </div>
   </div>
 
@@ -246,7 +249,7 @@
   <div class="section">
     <span class="section-icon">🔒</span>
     <h2>3. Third-Party Services</h2>
-    <p>Qatra uses exactly two external services, and nothing else:</p>
+    <p>Qatra uses the following external services, and nothing else:</p>
     <ul>
       <li>
         <strong>Google Firebase Analytics</strong> — anonymous usage statistics,
@@ -260,10 +263,37 @@
         only to return the current temperature. No account or identifier is
         attached to the request.
       </li>
+      <li>
+        <strong>Google AdMob</strong> (Android only, from version 1.2.1) — shows
+        one ad on the Statistics screen. Google may use your device's
+        advertising ID, device information, IP address (to estimate your
+        country) and how you interact with the ad to deliver, measure and limit
+        ads and to prevent fraud. In the EEA, the UK and Switzerland the app
+        first shows Google's consent form; ads are personalised only if you
+        agree, and you can change your choice later under
+        <em>Settings → Ad privacy settings</em>. You can reset or delete your
+        advertising ID in Android settings at any time. See
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from apps that use its services</a>.
+      </li>
+      <li>
+        <strong>HavoAds</strong> (Android only, from version 1.2.1) — shows an ad
+        on the Statistics screen when Google has none. According to HavoAds, its
+        ads set no cookies and build no profiles; the IP address is used only to
+        find your country and to filter repeated views, and is stored as an
+        hourly-changing hash deleted within about three hours. See the
+        <a href="https://havoads.com/privacy" target="_blank" rel="noopener">HavoAds privacy policy</a>.
+      </li>
     </ul>
+    <div class="highlight">
+      Qatra <strong>never</strong> sends your weight, age, sex, daily goal,
+      water history, health information or the coordinates used for weather to
+      AdMob or HavoAds, and does not use them to choose ads. Ad statistics in
+      Firebase Analytics (an ad was requested, shown or clicked, and by which
+      network) are not used for ad personalisation.
+    </div>
     <p>Qatra does <strong>not</strong> integrate any of the following:</p>
     <ul>
-      <li>Advertising networks (no ads of any kind)</li>
+      <li>Ads in the iOS version, or full-screen and pop-up ads in any version</li>
       <li>Crash-reporting services (Sentry, Crashlytics, etc.)</li>
       <li>Social login or social SDKs</li>
       <li>Payment processors</li>
@@ -300,6 +330,7 @@
       <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — to deliver reminders at precise times.</li>
       <li><strong>ACCESS_COARSE / FINE_LOCATION</strong> — only if you enable weather adjustment.</li>
       <li><strong>READ / WRITE_EXTERNAL_STORAGE</strong> (Android ≤ 12) — only used if you manually trigger a data export.</li>
+      <li><strong>AD_ID</strong> (from version 1.2.1) — lets Google AdMob read the advertising ID for ads, as described in section 3. Not shown as a prompt; controlled in Android settings.</li>
     </ul>
     <p><strong>iOS</strong></p>
     <ul>
@@ -322,7 +353,8 @@
       under the age of 13 (or the applicable age of digital consent in your
       jurisdiction). The app has no registration, no messaging and no user
       profile that could identify a child, and the usage statistics it sends are
-      anonymous.
+      anonymous. The app is not directed at children, and the ads in the Android
+      version are not targeted at children.
     </p>
     <p>
       If you believe a child has provided personal information through the app,
@@ -367,7 +399,7 @@
 ═══════════════════════════════════════════════════════════════════════════ -->
 <div class="content" id="content-ru" data-lang="ru">
 
-  <p class="updated">Последнее обновление: 5 августа 2026 г.</p>
+  <p class="updated">Последнее обновление: 24 декабря 2026 г.</p>
 
   <!-- Intro -->
   <div class="section" style="margin-top:24px">
@@ -382,6 +414,9 @@
       Ваш профиль и история питья остаются на устройстве. Наружу уходит только
       анонимная статистика использования, а при включённом учёте погоды —
       приблизительные координаты для запроса температуры.
+      Начиная с версии 1.2.1, в версии для <strong>Android</strong> показывается
+      реклама (раздел 3). Данные о здоровье и воде рекламным сетям никогда не
+      передаются. В версии для iOS рекламы нет.
     </div>
   </div>
 
@@ -452,7 +487,7 @@
   <div class="section">
     <span class="section-icon">🔒</span>
     <h2>3. Сторонние сервисы</h2>
-    <p>Qatra использует ровно два внешних сервиса и ничего больше:</p>
+    <p>Qatra использует следующие внешние сервисы и ничего больше:</p>
     <ul>
       <li>
         <strong>Google Firebase Analytics</strong> — анонимная статистика
@@ -466,10 +501,39 @@
         чтобы вернуть текущую температуру. К запросу не привязаны ни аккаунт, ни
         идентификатор.
       </li>
+      <li>
+        <strong>Google AdMob</strong> (только Android, с версии 1.2.1) — показывает
+        одно объявление на экране «Статистика». Google может использовать
+        рекламный идентификатор устройства, сведения об устройстве, IP-адрес
+        (чтобы определить страну) и ваши действия с объявлением, чтобы показывать
+        и измерять рекламу, ограничивать её частоту и бороться с мошенничеством.
+        В ЕЭЗ, Великобритании и Швейцарии приложение сначала показывает форму
+        согласия Google: персонализированная реклама — только если вы согласны,
+        а изменить выбор можно в <em>Настройки → Настройки конфиденциальности рекламы</em>.
+        Рекламный идентификатор можно в любой момент сбросить или удалить в
+        настройках Android. Подробнее —
+        <a href="https://policies.google.com/technologies/partner-sites?hl=ru" target="_blank" rel="noopener">как Google использует данные приложений, работающих с его сервисами</a>.
+      </li>
+      <li>
+        <strong>HavoAds</strong> (только Android, с версии 1.2.1) — показывает
+        объявление на экране «Статистика», когда у Google рекламы нет. По данным
+        HavoAds, их реклама не ставит cookies и не строит профили; IP-адрес нужен
+        только чтобы определить страну и отсеять повторные просмотры, хранится в
+        виде хеша, который меняется каждый час, и удаляется примерно через три
+        часа. Подробнее —
+        <a href="https://havoads.com/privacy" target="_blank" rel="noopener">политика конфиденциальности HavoAds</a>.
+      </li>
     </ul>
+    <div class="highlight">
+      Qatra <strong>никогда</strong> не передаёт в AdMob и HavoAds ваш вес,
+      возраст, пол, дневную норму, историю воды, данные о здоровье и координаты
+      для погоды и не использует их для выбора рекламы. Статистика рекламы в
+      Firebase Analytics (запрошено, показано или нажато объявление и какой
+      сетью) не используется для персонализации рекламы.
+    </div>
     <p>Qatra <strong>не</strong> включает никаких:</p>
     <ul>
-      <li>Рекламных сетей (реклама отсутствует полностью)</li>
+      <li>Рекламы в версии для iOS, а также полноэкранной и всплывающей рекламы в любой версии</li>
       <li>Сервисов отчётов о сбоях (Sentry, Crashlytics и т.п.)</li>
       <li>SDK социальных сетей или систем входа через соцсети</li>
       <li>Платёжных систем</li>
@@ -506,6 +570,7 @@
       <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — для доставки напоминаний в точное время.</li>
       <li><strong>ACCESS_COARSE / FINE_LOCATION</strong> — только при включённом учёте погоды.</li>
       <li><strong>READ / WRITE_EXTERNAL_STORAGE</strong> (Android ≤ 12) — только при ручном экспорте данных.</li>
+      <li><strong>AD_ID</strong> (с версии 1.2.1) — позволяет Google AdMob читать рекламный идентификатор для рекламы, как описано в разделе 3. Запроса на экране нет, управляется в настройках Android.</li>
     </ul>
     <p><strong>iOS</strong></p>
     <ul>
@@ -528,6 +593,8 @@
       до 13 лет (или иного применимого возраста согласия в вашей юрисдикции).
       В приложении нет регистрации, переписки и профиля, по которому можно
       опознать ребёнка, а отправляемая статистика использования анонимна.
+      Приложение не предназначено для детей, и реклама в версии для Android
+      на детей не нацелена.
     </p>
     <p>
       Если вы считаете, что ребёнок предоставил персональные данные через
